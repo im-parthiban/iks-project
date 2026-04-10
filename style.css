@@ -310,7 +310,7 @@ footer {
     height: 100%;
     object-fit: cover;
     border-radius: 15px;
-
+    z-index: 1;
     opacity: 0;
     transition: opacity 1s ease-in-out;
 }
@@ -318,4 +318,93 @@ footer {
 /* active image */
 .fade-slider img.active {
     opacity: 1;
+}
+
+/* 🔥 GUIDED TEXT ANIMATION */
+/* ===== PREMIUM ANIMATED BADGE ===== */
+.guide-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin: 15px 0;
+    padding: 10px 22px;
+
+    border-radius: 30px;
+
+    /* glass look */
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+
+    font-size: 14px;
+    color: #ddd;
+
+    /* shadow */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* 🎓 icon */
+.guide-badge .icon {
+    font-size: 16px;
+}
+
+/* 🌈 animated gradient text */
+.guide-badge .name {
+    font-weight: 600;
+    background: linear-gradient(90deg, #ff6a00, #ee0979, #00c9ff, #92fe9d);
+    background-size: 300% 300%;
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: gradientText 5s ease infinite;
+}
+
+/* 🔥 moving gradient animation */
+@keyframes gradientText {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ✨ soft glow pulse */
+.guide-badge {
+    animation: badgeGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes badgeGlow {
+    0% {
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    100% {
+        box-shadow: 0 8px 25px rgba(255, 106, 0, 0.4);
+    }
+}
+
+/* ✨ continuous shine */
+.guide-badge::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.25),
+        transparent
+    );
+
+    animation: shineMove 4s linear infinite;
+}
+
+@keyframes shineMove {
+    0% { left: -100%; }
+    100% { left: 100%; }
 }

@@ -5,7 +5,7 @@
     <title>Indian Knowledge System</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    
+
 </head>
 
 <body>
@@ -37,9 +37,11 @@
 
             <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Taj-Mahal.jpg" class="fade active">
             <img src="https://tse4.mm.bing.net/th/id/OIP.z17_tX_k9FHyRT0plE-xIgHaFM?pid=Api&P=0&h=180" class="fade">
-            <img src="https://assets.gqindia.com/photos/64d1d3673d23c9d61fbe3fca/16:9/w_2560%2Cc_limit/005%2520(1).jpg" class="fade">
+            <img src="https://assets.gqindia.com/photos/64d1d3673d23c9d61fbe3fca/16:9/w_2560%2Cc_limit/005%2520(1).jpg"
+                class="fade">
             <img src="https://wallpaperaccess.com/full/10755797.jpg" class="fade">
-            <img src="https://images.carandbike.com/cms/articles/3202400/articles/3202461/40_UNESCO_Heritage_Sites_2022_09_27_T11_05_35_346_Z_533e76612d.jpg" class="fade">
+            <img src="https://images.carandbike.com/cms/articles/3202400/articles/3202461/40_UNESCO_Heritage_Sites_2022_09_27_T11_05_35_346_Z_533e76612d.jpg"
+                class="fade">
 
         </div>
         <p>
@@ -67,6 +69,11 @@
     <footer>
         <p>Indian Knowledge System Project</p>
 
+        <p class="guide-badge">
+            <span class="icon">🎓</span>
+            Guided by <span class="name">Mrs. R. Dheepa AP/CA</span>
+        </p><br>
+
         <small>
             © Developed by: S S Parthiban <br>
             Department: BCA <br>
@@ -79,24 +86,24 @@
             document.getElementById("navLinks").classList.toggle("show");
         }
 
-        
-    let fadeIndex = 0;
-    const images = document.querySelectorAll(".fade");
 
-    function showFadeImages() {
-        images.forEach((img, i) => {
-            img.classList.remove("active");
-        });
+        let fadeIndex = 0;
+        const images = document.querySelectorAll(".fade");
 
-        fadeIndex++;
-        if (fadeIndex >= images.length) {
-            fadeIndex = 0;
+        function showFadeImages() {
+            images.forEach((img, i) => {
+                img.classList.remove("active");
+            });
+
+            fadeIndex++;
+            if (fadeIndex >= images.length) {
+                fadeIndex = 0;
+            }
+
+            images[fadeIndex].classList.add("active");
         }
 
-        images[fadeIndex].classList.add("active");
-    }
-
-    setInterval(showFadeImages, 2000);
+        setInterval(showFadeImages, 2000);
 
     </script>
 </body>
