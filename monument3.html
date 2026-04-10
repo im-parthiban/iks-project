@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Hampi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+/* 🌈 Background animation */
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+animation:bg 10s infinite alternate;
+}
+
+@keyframes bg{
+0%{background:#fddb92;}
+50%{background:#a1c4fd;}
+100%{background:#c2ffd8;}
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:30px;
+}
+
+/* 🔥 Gradient Title */
+header h1{
+font-size:2.8em;
+background:linear-gradient(90deg,#ff6a00,#00c9ff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+/* SECTION */
+section{
+padding:20px;
+text-align:center;
+}
+
+/* 🌟 Main Image */
+.main-img{
+width:90%;
+max-width:700px;
+border-radius:20px;
+margin:20px 0;
+transition:0.5s;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.main-img:hover{
+transform:scale(1.05);
+}
+
+/* ✨ Glass Card */
+.card{
+background:rgba(255,255,255,0.25);
+backdrop-filter:blur(12px);
+padding:25px;
+border-radius:20px;
+max-width:900px;
+margin:auto;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* TEXT */
+.card p{
+font-size:18px;
+line-height:1.8;
+}
+
+/* 🎥 SLIDESHOW */
+.slideshow{
+position:relative;
+width:90%;
+max-width:500px;
+margin:auto;
+}
+
+.slideshow img{
+width:100%;
+border-radius:15px;
+position:absolute;
+opacity:0;
+transition:opacity 1s ease-in-out;
+}
+
+.slideshow img.active{
+opacity:1;
+position:relative;
+}
+
+/* TITLE */
+h2{
+margin-top:30px;
+font-size:26px;
+}
+
+/* 📱 Responsive */
+@media(max-width:768px){
+header h1{
+font-size:2em;
+}
+.card p{
+font-size:16px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Hampi</h1>
+</header>
+
+<section>
+
+<img src="https://tse3.mm.bing.net/th/id/OIP.Qr2SUa80EdBcnFpV44IePwHaE7?pid=Api&P=0&h=180">
+
+<div class="card">
+<p>
+Hampi in Karnataka was the capital of the Vijayanagara Empire and is one of the most important historical sites in India.
+</p>
+
+<p>
+It is famous for its ancient ruins, temples, stone chariots, and breathtaking landscapes. 
+Hampi is a UNESCO World Heritage Site and attracts tourists from all over the world.
+</p>
+</div>
+
+<h2>More Views</h2>
+
+<div class="slideshow">
+<img src="https://tse2.mm.bing.net/th/id/OIP.HKSvfviAypu0nxNOspWe1AHaE7?pid=Api&P=0&h=180" class="active">
+<img src="https://tse4.mm.bing.net/th/id/OIP.M0wFUEtvskmCzLnRFVTujgHaEK?pid=Api&P=0&h=180">
+<img src="https://tse2.mm.bing.net/th/id/OIP.1tl-61apcWX3M_9Og8hJlgHaE8?pid=Api&P=0&h=180">
+</div>
+
+</section>
+
+<script>
+
+/* 🔥 Fade slideshow */
+const slides = document.querySelectorAll(".slideshow img");
+let index = 0;
+
+setInterval(()=>{
+slides[index].classList.remove("active");
+index = (index + 1) % slides.length;
+slides[index].classList.add("active");
+},3000);
+
+</script>
+
+</body>
+
+</html>

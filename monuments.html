@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Indian Knowledge System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Indian Monuments</h1>
+    </header>
+
+    <nav>
+
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="heritage.html">Heritage</a>
+            <a href="ayurveda.html">Ayurveda</a>
+            <a href="temples.html">Temples</a>
+            <a href="monuments.html">Monuments</a>
+        </div>
+
+    </nav>
+
+    <section>
+
+        <h2>Explore Monuments</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.N_f-WIfXamPwyT_tSCA4kgHaE7?pid=Api&P=0&h=180">
+                <h3>Taj Mahal</h3>
+                <a href="monument1.html">View Details</a>
+            </div>
+
+            <div class="card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.r-w_b_tFlXjW0dABSIRplwHaLj?pid=Api&P=0&h=180">
+                <h3>Qutub Minar</h3>
+                <a href="monument2.html">View Details</a>
+            </div>
+
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.YLpN1GE5qEjhw-vclbTS7AHaFj?pid=Api&P=0&h=180">
+                <h3>Hampi</h3>
+                <a href="monument3.html">View Details</a>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Indian Knowledge System</p>
+        <small>
+        © Developed by: S S Parthiban <br>
+        Department: BCA <br>
+        Year: 2nd Year (2026)
+    </small>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navLinks").classList.toggle("show");
+        }
+    </script>
+</body>
+
+</html>

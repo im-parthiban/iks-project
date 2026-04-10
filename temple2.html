@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Brihadeeswarar Temple</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            animation: bg 10s infinite alternate;
+        }
+
+        /* 🌈 Background animation */
+        @keyframes bg {
+            0% {
+                background: #ffecd2;
+            }
+
+            50% {
+                background: #fcb69f;
+            }
+
+            100% {
+                background: #a1c4fd;
+            }
+        }
+
+        header {
+            text-align: center;
+            padding: 25px;
+            background: #000;
+            color: #fff;
+        }
+
+        /* Section */
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Main image */
+        .main-img {
+            width: 90%;
+            max-width: 650px;
+            border-radius: 15px;
+            margin: 20px 0;
+            transition: 0.4s;
+        }
+
+        .main-img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Card */
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 900px;
+            margin: auto;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Slideshow */
+        .slideshow img {
+            width: 300px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        /* Responsive */
+        @media(max-width:768px) {
+            .slideshow img {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Brihadeeswarar Temple</h1>
+    </header>
+
+    <section>
+
+        <img src="https://tse4.mm.bing.net/th/id/OIP.TQtWedwg88AO4yh9Dof7zAHaFJ?pid=Api&P=0&h=180" class="main-img">
+
+        <div class="card">
+            <p>
+                Brihadeeswarar Temple in Thanjavur is a UNESCO World Heritage Site built by Raja Raja Chola I.
+                It is famous for its massive vimana (tower) and is one of the greatest architectural achievements of
+                India.
+            </p>
+
+            <p>
+                The temple is built entirely of granite and showcases the brilliance of Chola engineering and art.
+                The huge Nandi statue and intricate carvings make it a must-visit historical monument.
+            </p>
+        </div>
+
+        <h2>Temple Views</h2>
+
+        <div class="slideshow">
+            <img id="slide1" src="https://tse1.mm.bing.net/th/id/OIP.whxrDAtcqJSJYgZkRtTXNgHaEK?pid=Api&P=0&h=180">
+        </div>
+
+    </section>
+
+    <script>
+        const images1 = [
+            "https://tse1.mm.bing.net/th/id/OIP.6EorYdIuNLqs3DIqaoddBwHaFj?pid=Api&P=0&h=180",
+            "https://tse4.mm.bing.net/th/id/OIP.Z4Jnr9WzPeG50EY5bParrwHaEO?pid=Api&P=0&h=180",
+            "https://tse2.mm.bing.net/th/id/OIP.fmp7Bu3N4ZdS4DpmLg8mtgHaEl?pid=Api&P=0&h=180"
+        ];
+
+        let i = 0;
+        setInterval(() => {
+            i = (i + 1) % images1.length;
+            document.getElementById("slide1").src = images1[i];
+        }, 3000);
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Indian Heritage</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Ancient Indian Heritage</h1>
+    </header>
+
+    <nav>
+
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="heritage.html">Heritage</a>
+            <a href="ayurveda.html">Ayurveda</a>
+            <a href="temples.html">Temples</a>
+            <a href="monuments.html">Monuments</a>
+        </div>
+
+    </nav>
+
+    <section>
+
+        <div class="slider">
+            
+            <div class="slides" id="slides">
+
+                <img src="https://www.gosahin.com/go/p/b/1517602141_brihadishvara1.jpg">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.HQnQjIcWlHdxhXuiVuj9aAHaEO?pid=Api&P=0&h=180">
+                <img src="https://mysimplesojourn.com/wp-content/uploads/2023/06/UNESCO-India.jpg">
+                <img
+                    src="https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2022/08/21205407/Humayuns-Tomb-Inside-Image.png">
+
+            </div>
+        </div>
+
+        <p>
+            Indian heritage represents thousands of years of cultural and intellectual development. Ancient texts such
+            as the Vedas, Upanishads, and epics contain knowledge about philosophy, astronomy, mathematics, medicine,
+            and spirituality. Traditional education systems like the Gurukul helped preserve and transmit this knowledge
+            across generations. India's heritage also includes classical arts, music, dance, literature, and
+            architecture that continue to influence the modern world.
+        </p>
+
+    </section>
+
+    <footer>
+        <p>Indian Knowledge System</p>
+        <small>
+            © Developed by: S S Parthiban <br>
+            Department: BCA <br>
+            Year: 2nd Year (2026)
+        </small>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navLinks").classList.toggle("show");
+        }
+
+
+        let index = 0;
+
+        function slideImages() {
+            const slides = document.getElementById("slides");
+            const totalImages = slides.children.length;
+
+            index++;
+            if (index >= totalImages) {
+                index = 0;
+            }
+
+            slides.style.transform = `translateX(-${index * 100}%)`;
+        }
+
+        setInterval(slideImages, 2000); // change every 3 sec
+
+    </script>
+</body>
+
+</html>

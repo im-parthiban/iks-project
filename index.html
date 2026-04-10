@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Indian Knowledge System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <header>
+        <h1>Indian Knowledge System: A Journey Through Ancient Wisdom and Culture</h1>
+        <p>Ancient Heritage | Ayurveda | Temples | Monuments</p>
+    </header>
+
+    <nav>
+
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="heritage.html">Heritage</a>
+            <a href="ayurveda.html">Ayurveda</a>
+            <a href="temples.html">Temples</a>
+            <a href="monuments.html">Monuments</a>
+        </div>
+
+    </nav>
+
+    <section>
+
+        <h3>Explore Indian Heritage</h3>
+
+        <div class="fade-slider">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Taj-Mahal.jpg" class="fade active">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.z17_tX_k9FHyRT0plE-xIgHaFM?pid=Api&P=0&h=180" class="fade">
+            <img src="https://assets.gqindia.com/photos/64d1d3673d23c9d61fbe3fca/16:9/w_2560%2Cc_limit/005%2520(1).jpg" class="fade">
+            <img src="https://wallpaperaccess.com/full/10755797.jpg" class="fade">
+            <img src="https://images.carandbike.com/cms/articles/3202400/articles/3202461/40_UNESCO_Heritage_Sites_2022_09_27_T11_05_35_346_Z_533e76612d.jpg" class="fade">
+
+        </div>
+        <p>
+            India has one of the world's oldest civilizations and a rich tradition of knowledge in science, medicine,
+            mathematics, philosophy, and architecture. Ancient Indian scholars developed systems of education and
+            research that influenced many civilizations. The Indian Knowledge System includes the Vedas, Ayurveda, Yoga,
+            temple architecture, literature, arts, and cultural practices. This project presents important aspects of
+            India's heritage including traditional medicine, temples, and historical monuments.
+        </p>
+
+        <h3>Vedic Chant Audio</h3>
+
+        <audio controls>
+            <source src="vdo/audio.mp3" type="audio/mpeg">
+        </audio>
+
+        <h3>Indian Heritage Video</h3>
+
+        <video width="500" controls>
+            <source src="vdo/iks-vdo.mp4" type="video/mp4">
+        </video>
+
+    </section>
+
+    <footer>
+        <p>Indian Knowledge System Project</p>
+
+        <small>
+            © Developed by: S S Parthiban <br>
+            Department: BCA <br>
+            Year: 2nd Year (2026)
+        </small>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navLinks").classList.toggle("show");
+        }
+
+        
+    let fadeIndex = 0;
+    const images = document.querySelectorAll(".fade");
+
+    function showFadeImages() {
+        images.forEach((img, i) => {
+            img.classList.remove("active");
+        });
+
+        fadeIndex++;
+        if (fadeIndex >= images.length) {
+            fadeIndex = 0;
+        }
+
+        images[fadeIndex].classList.add("active");
+    }
+
+    setInterval(showFadeImages, 2000);
+
+    </script>
+</body>
+
+</html>

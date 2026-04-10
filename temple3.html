@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Konark Sun Temple</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* 🌈 Animated background */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            animation: bg 10s infinite alternate;
+            color: #222;
+        }
+
+        @keyframes bg {
+            0% {
+                background: #fddb92;
+            }
+
+            50% {
+                background: #d1fdff;
+            }
+
+            100% {
+                background: #fbc2eb;
+            }
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* 🔥 Gradient Title */
+        header h1 {
+            font-size: 2.8em;
+            background: linear-gradient(90deg, #ff6a00, #ee0979);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        /* SECTION */
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* 🌟 Main Image */
+        .main-img {
+            width: 90%;
+            max-width: 700px;
+            border-radius: 20px;
+            margin: 20px 0;
+            transition: 0.5s;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .main-img:hover {
+            transform: scale(1.05);
+        }
+
+        /* ✨ Glass Card */
+        .card {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            border-radius: 20px;
+            max-width: 900px;
+            margin: auto;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 📝 Text styling */
+        .card p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        /* 🔥 Section Title */
+        h2 {
+            margin-top: 30px;
+            font-size: 28px;
+            color: #333;
+        }
+
+        /* 🎥 SLIDESHOW */
+        .slideshow {
+            position: relative;
+            width: 90%;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        .slideshow img {
+            width: 100%;
+            border-radius: 15px;
+            position: absolute;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        /* Active image */
+        .slideshow img.active {
+            opacity: 1;
+            position: relative;
+        }
+
+        /* 📱 Responsive */
+        @media(max-width:768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .card p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Konark Sun Temple</h1>
+    </header>
+
+    <section>
+
+        <img src="https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2022/12/16180313/Konark-Sun-Temple-In-Odisha.jpg"
+            class="main-img">
+
+        <div class="card">
+            <p>
+                Konark Sun Temple in Odisha is designed like a giant chariot dedicated to the Sun God Surya.
+                It is famous for its intricate carvings and massive stone wheels.
+            </p>
+
+            <p>
+                Built in the 13th century, the temple represents the peak of Kalinga architecture.
+                It is a UNESCO World Heritage Site and a symbol of India’s rich cultural heritage.
+            </p>
+        </div>
+
+        <h2>Temple Views</h2>
+
+        <div class="slideshow">
+            <img src="https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2022/12/16180313/Konark-Sun-Temple-In-Odisha.jpg"
+                class="active">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.C7QuSpPFueVe7euvtObCKwHaDw?pid=Api&P=0&h=180">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.N3BSFr221NUzkONhMLEnngHaD3?pid=Api&P=0&h=180">
+        </div>
+
+      
+
+    </section>
+
+    <script>
+
+        /* 🔥 Fade slideshow */
+        const slides = document.querySelectorAll(".slideshow img");
+        let index = 0;
+
+        setInterval(() => {
+            slides[index].classList.remove("active");
+            index = (index + 1) % slides.length;
+            slides[index].classList.add("active");
+        }, 3000);
+
+    </script>
+
+</body>
+
+</html>

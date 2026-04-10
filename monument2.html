@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Qutub Minar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* 🌈 Background animation */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            animation: bg 10s infinite alternate;
+        }
+
+        @keyframes bg {
+            0% {
+                background: #f6d365;
+            }
+
+            50% {
+                background: #fda085;
+            }
+
+            100% {
+                background: #a1c4fd;
+            }
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* 🔥 Gradient Title */
+        header h1 {
+            font-size: 2.8em;
+            background: linear-gradient(90deg, #ff512f, #dd2476);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        /* SECTION */
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* 🌟 Main Image */
+        .main-img {
+            width: 90%;
+            max-width: 700px;
+            border-radius: 20px;
+            margin: 20px 0;
+            transition: 0.5s;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .main-img:hover {
+            transform: scale(1.05);
+        }
+
+        /* ✨ Glass Card */
+        .card {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(12px);
+            padding: 25px;
+            border-radius: 20px;
+            max-width: 900px;
+            margin: auto;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        /* TEXT */
+        .card p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        /* 🎥 SLIDESHOW */
+        .slideshow {
+            position: relative;
+            width: 90%;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        .slideshow img {
+            width: 100%;
+            border-radius: 15px;
+            position: absolute;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .slideshow img.active {
+            opacity: 1;
+            position: relative;
+        }
+
+        /* TITLE */
+        h2 {
+            margin-top: 30px;
+            font-size: 26px;
+        }
+
+        /* 📱 Responsive */
+        @media(max-width:768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .card p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Qutub Minar</h1>
+    </header>
+
+    <section>
+
+        <img src="https://tse3.mm.bing.net/th/id/OIP.FV53VMWC42QbMTODAJyvHwHaEK?pid=Api&P=0&h=180" class="main-img">
+
+        <div class="card">
+            <p>
+                Qutub Minar in Delhi is the tallest brick minaret in the world, standing at a height of 73 meters.
+                It was built in the 12th century by Qutb-ud-din Aibak.
+            </p>
+
+            <p>
+                This UNESCO World Heritage Site reflects Indo-Islamic architecture with intricate carvings and verses
+                from the Quran engraved on its walls. It remains one of the most iconic landmarks in India.
+            </p>
+        </div>
+
+        <h2>More Views</h2>
+
+        <div class="slideshow">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.rxEMVJY76O0VT6GGZIzv7QHaLH?pid=Api&P=0&h=180" class="active">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.9L6flf_LAfcDE3a_6DHkZAHaE7?pid=Api&P=0&h=180">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.pXFlTKOPJe5PBpwMB1n9cgHaIj?pid=Api&P=0&h=180">
+        </div>
+
+    </section>
+
+    <script>
+
+        /* 🔥 Fade slideshow */
+        const slides = document.querySelectorAll(".slideshow img");
+        let index = 0;
+
+        setInterval(() => {
+            slides[index].classList.remove("active");
+            index = (index + 1) % slides.length;
+            slides[index].classList.add("active");
+        }, 3000);
+
+    </script>
+
+</body>
+
+</html>
